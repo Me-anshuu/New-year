@@ -1,0 +1,59 @@
+Create a stunning, premium, interactive Happy New Year 2027 website for my best friend. The website should feel like a magical digital gift, filled with love, friendship, nostalgia, emotions, surprises, and beautiful animations.
+
+Make it a fully responsive 5-page website with a consistent aesthetic, smooth transitions, and an unforgettable user experience.
+
+🎨 Overall design
+Theme: Dreamy, romantic friendship aesthetic, magical midnight celebration.
+Colors: Midnight blue, black, lavender, soft pink, purple, and golden sparkles.
+Use glassmorphism, glowing buttons, floating hearts, stars, fireworks, and smooth animations.
+Beautiful typography with elegant headings and handwritten-style fonts.
+Add background music with a visible mute/unmute button.
+Make it mobile-friendly and visually stunning.
+PAGE 1: A Little Surprise ✨
+Create a beautiful landing page with a starry night sky.
+Show a glowing text: "Hey Bestie! Someone has a little surprise for you..."
+Add floating hearts, stars, and magical particles.
+Add a countdown-style New Year visual.
+Create a button saying "Open Your Surprise ❤️".
+On clicking, show a beautiful animated transition to the next page.
+PAGE 2: Our Beautiful Memories 📸
+Heading: "Some Moments Are Forever..."
+Create a beautiful animated photo gallery for our friendship pictures.
+Include photo frames, polaroid-style cards, and hover effects.
+Add captions under each picture.
+Add a memory timeline showing our friendship journey.
+Use placeholder images that I can easily replace with my own pictures.
+PAGE 3: A Letter From My Heart 💌
+Create a realistic animated envelope.
+When clicked, the envelope should open and reveal a heartfelt letter.
+Write an emotional friendship letter thanking my bestie for being part of my life.
+Include beautiful typing animations.
+Make the page emotional, personal, and heartwarming.
+PAGE 4: 365 Days, 365 Wishes 🌸
+Create a beautiful interactive wishing experience.
+Show a glowing magical gift box.
+When clicked, reveal multiple animated wishes for the upcoming year.
+Include wishes for happiness, success, health, peace, laughter, adventures, and dreams.
+Add floating balloons, confetti, and fireworks.
+Include a button saying "One Last Surprise..."
+PAGE 5: Happy New Year, Bestie! 🎆
+Make this the grand finale.
+Show huge animated "HAPPY NEW YEAR 2027!" text.
+Add spectacular fireworks and confetti animations.
+Display a long, heartfelt friendship message.
+Add a beautiful final photo or friendship collage.
+End with the message: "No matter what this year brings, I hope we stay together, create more memories, and keep making each other smile. Love you, bestie! ❤️"
+Add a replay button to experience the surprise again.
+⚡ Technical requirements
+Build all 5 pages with working navigation.
+Use React, Tailwind CSS, and Framer Motion.
+Add smooth page transitions.
+Make every button functional.
+Ensure animations are smooth and performance-friendly.
+Make all text, images, and captions easy to customize.
+Add a music toggle and ensure audio starts only after user interaction.
+Make the website responsive on mobile, tablet, and desktop.
+Use clean, reusable components and maintainable code.
+Do not leave any broken links or unfinished sections.
+
+IMPORTANT: The final website should not look like a generic template. It should feel like a personal handmade digital gift that makes my best friend smile, feel special, and maybe even cry happy tears. ❤️
